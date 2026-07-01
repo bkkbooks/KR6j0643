@@ -1,0 +1,41 @@
+canonical_identifier: bkk:krp/KR6j0643/v1
+canonical_location: https://kanripo.org/bkk/KR6j0643/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說蓮華眼陀羅尼經
+  identifiers:
+    alt_id:
+    - T21n1411
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1411.xml
+    old_id: T21n1411
+  edition:
+    short: bkk
+editions:
+- {short: 明, label: 明, source_xml_id: wit1}
+- {short: 宋, label: 宋, source_xml_id: wit2}
+- {short: 元, label: 元, source_xml_id: wit3}
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0643_000.yaml, hash: 'sha256:c794a66e0b1a66852018fab4a654138f84c2736671e52b9157afca0cf47d8f92'}
+  - {seq: 1, filename: KR6j0643_001.yaml, hash: 'sha256:0e153a42cfbf7600ad7e15485a2e5a2373a695ee4e15c03b136c31830693da22'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0643_001.markers.yaml, hash: 'sha256:03cde3a35a16e23602abd7135e254ee28c88e77d6dd4437fef23d4abe42b24e2'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0643_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 363
+  label: 佛說蓮華眼陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:15d099c35f7b5a9e1a6564137c55610db6ae91f0397637fbeda26294faa35d9e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
